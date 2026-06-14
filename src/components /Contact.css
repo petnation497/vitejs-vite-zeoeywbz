@@ -1,0 +1,81 @@
+.contact{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:100px 0;
+
+    }
+
+    .contact h2{
+
+    font-size:55px;
+
+    color:#ff4d67;
+
+    margin-bottom:40px;
+
+    }
+
+    form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+    max-width:600px;
+
+    }
+
+    input{
+
+    padding:18px;
+
+    background:#252843;
+
+    border:none;
+
+    color:white;
+
+    font-size:17px;
+
+    }
+
+    textarea{
+
+    height:180px;
+
+    padding:18px;
+
+    resize:none;
+
+    background:#252843;
+
+    border:none;
+
+    color:white;
+
+    font-size:17px;
+
+    }
+
+    button{
+
+    width:220px;
+
+    padding:18px;
+
+    border:none;
+
+    background:#ff4d67;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    }

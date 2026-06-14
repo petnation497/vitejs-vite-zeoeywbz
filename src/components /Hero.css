@@ -1,0 +1,112 @@
+.hero{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:100px 0;
+
+    }
+
+    .hero-left{
+
+    max-width:600px;
+
+    }
+
+    .hero-left h1{
+
+    font-size:70px;
+    color:white;
+    line-height:1.1;
+
+    }
+
+    .hero-left p{
+
+    margin-top:25px;
+    color:#8d8d8d;
+    font-size:18px;
+    line-height:30px;
+
+    }
+
+    .hero-left button{
+
+    margin-top:35px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    background:#ff4d67;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    }
+
+    .hero-right{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+
+    }
+
+    .line{
+
+    width:2px;
+    height:180px;
+
+    background:#555;
+
+    }
+
+    .circle{
+
+    width:20px;
+    height:20px;
+
+    border-radius:50%;
+
+    border:2px solid #ff4d67;
+
+    }
+
+    .active{
+
+    background:#ff4d67;
+
+    }
+
+    @media(max-width:768px){
+
+    .hero{
+
+    flex-direction:column;
+    text-align:center;
+
+    }
+
+    .hero-left h1{
+
+    font-size:50px;
+
+    }
+
+    .hero-right{
+
+    display:none;
+
+    }
+
+    }
+}
